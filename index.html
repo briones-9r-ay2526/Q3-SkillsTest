@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Skills Test</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <div class="container p-3">
+
+        <header class="header bg-info">
+            <h1 class="text-center text-white p-3">&#128221; Cine Sophia Tickets</h1>
+        </header>
+
+        <!-- INFO -->
+        
+        
+        <form>      
+            <h5 class="mb-2 mt-3">STUDENT DETAILS</h5>
+            <p class="mb-1"><label for="name">Full Name:</label></p>
+            <input type="text" id="name" name="name" placeholder="Enter your full name"><br>
+
+            <h5 class="mb-2 mt-3">TICKET SELECTION</h5>
+            <p class="mb-1"><label for="qty">Quantity (&#8369;250.00 each):</label></p>
+	        <input type="number" id="qty" value="0" min="1"><br>
+
+            <hr>
+
+            <p class="mb-1"><label for="subtotal">Subtotal:</label></p>
+	        <input type="number" id="subtotal" readonly><br>
+
+            <br>
+
+            <p class="mb-1"><label for="adminfee">Admin Fee:</label></p>
+	        <input type="number" id="adminfee" value="50.00" readonly><br>
+
+            <br>
+
+            <p class="mb-1"><label for="total">Total:</label></p>
+	        <input type="number" id="total" readonly><br>
+        </form>
+
+        <button type="button" class="btn btn-info mt-3  " onclick="getTotal()">Calculate</button>   
+        <button type="button" class="btn btn-info mt-3" onclick="window.location.reload()">Refresh</button>
+        
+
+
+
+
+
+
+    </div>
+
+<script src="main.js"></script>
+</body>
+</html>
